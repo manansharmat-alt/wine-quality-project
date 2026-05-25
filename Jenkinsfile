@@ -28,7 +28,7 @@ pipeline {
         stage('Monitoring') {
 
             steps {
-                sh 'python monitor.py'
+                sh 'python3 monitor.py'
             }
         }
     }
