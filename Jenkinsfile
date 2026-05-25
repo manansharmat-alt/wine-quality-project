@@ -7,7 +7,7 @@ pipeline {
         stage('Clone Repository') {
 
             steps {
-                git 'https://github.com/your-username/wine-quality-project.git'
+               git branch: 'main',url: 'https://github.com/manansharmat-alt/wine-quality-project.git'
             }
         }
 
