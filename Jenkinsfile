@@ -21,7 +21,12 @@ pipeline {
         stage('Run Container') {
 
             steps {
-                sh 'docker run -d --name wine-container wine-quality-app'
+                sh '''
+                docker stop wine-container || true
+                docker rm wine-container || true
+
+                docker run -d --name wine-container wine-quality-app
+                '''
             }
         }
 
