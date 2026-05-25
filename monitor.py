@@ -1,15 +1,11 @@
-# ==========================================
-# MONITORING SCRIPT
-# ==========================================
-
 import os
 import time
 
 print("Monitoring Started...")
 
-while True:
+for i in range(5):
 
-    print("\nChecking Model Files...")
+    print("\nChecking Files...")
 
     if os.path.exists("wine_model.pkl"):
         print("Model File Found")
@@ -25,4 +21,6 @@ while True:
 
     print("Application Running Properly")
 
-    time.sleep(10)
+    time.sleep(5)
+
+print("\nMonitoring Finished")
